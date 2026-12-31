@@ -1,6 +1,7 @@
 const escape = v => String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+export const cardFileName = name => name === 'header' ? 'header-v3' : name;
 function picture(name,alt,width,theme) {
-  const base='profile/cards/v2/'+name;
+  const base='profile/cards/v2/'+cardFileName(name);
   if(theme) return '<img width="'+width+'" alt="'+escape(alt)+'" src="'+base+(theme==='light'?'-light':'')+'.svg">';
   return '<picture>\n  <source media="(prefers-color-scheme: light)" srcset="'+base+'-light.svg">\n  <img width="'+width+'" alt="'+escape(alt)+'" src="'+base+'.svg">\n</picture>';
 }

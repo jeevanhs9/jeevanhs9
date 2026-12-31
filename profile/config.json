@@ -4,8 +4,8 @@
   "shortName": "JEEVAN",
   "role": "AI & Data Science engineering student",
   "location": "Bengaluru, India",
-  "portrait": "portrait.png",
-  "portraitCrop": { "left": 0.30, "top": 0.065, "size": 0.38 },
+  "portrait": "portrait.jpg",
+  "portraitCrop": { "left": 0.045, "top": 0.07, "size": 0.91 },
   "about": [
     { "message": "Building intelligent applications and this profile", "date": "today" },
     { "message": "Exploring machine learning and computer vision", "date": "ongoing" },

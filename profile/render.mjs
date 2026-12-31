@@ -3,7 +3,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { loadData } from './data.mjs';
 import { renderCards } from './art.mjs';
-import { profileLayout } from './layout.mjs';
+import { cardFileName, profileLayout } from './layout.mjs';
 
 const root=path.dirname(fileURLToPath(import.meta.url));
 async function main() {
@@ -14,7 +14,7 @@ async function main() {
   for(const theme of ['dark','light']) {
     const cards=await renderCards(cfg,data,theme);
     for(const [name,svg] of Object.entries(cards)) {
-      await fs.writeFile(path.join(dir,name+(theme==='light'?'-light':'')+'.svg'),svg+'\n');
+      await fs.writeFile(path.join(dir,cardFileName(name)+(theme==='light'?'-light':'')+'.svg'),svg+'\n');
     }
   }
   await fs.writeFile(path.join(root,'../README.md'),profileLayout(cfg));

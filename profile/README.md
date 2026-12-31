@@ -1,7 +1,7 @@
 # Profile cards
 
 Edit profile/config.json to change the profile text, links, stack, projects, colors and portrait crop.
-The portrait is the public GitHub avatar saved in profile/portrait.png. To use another photo,
+The portrait is the supplied photo saved in profile/portrait.jpg. To use another photo,
 place it in profile/ and set the portrait filename and normalized crop coordinates in the config.
 
 Use Node.js 22 or newer.
