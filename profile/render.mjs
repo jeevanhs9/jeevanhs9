@@ -9,7 +9,7 @@ const root=path.dirname(fileURLToPath(import.meta.url));
 async function main() {
   const cfg=JSON.parse(await fs.readFile(path.join(root,'config.json'),'utf8'));
   const data=await loadData(cfg.username);
-  const dir=path.join(root,'cards');
+  const dir=path.join(root,'cards','v2');
   await fs.mkdir(dir,{recursive:true});
   for(const theme of ['dark','light']) {
     const cards=await renderCards(cfg,data,theme);
@@ -17,8 +17,6 @@ async function main() {
       await fs.writeFile(path.join(dir,name+(theme==='light'?'-light':'')+'.svg'),svg+'\n');
     }
   }
-  // Replace the old combined links card with individual linked cards.
-  for(const name of ['links.svg','links-light.svg']) await fs.rm(path.join(dir,name),{force:true});
   await fs.writeFile(path.join(root,'../README.md'),profileLayout(cfg));
   console.log('Rendered light and dark cards using '+data.source+' data.');
 }

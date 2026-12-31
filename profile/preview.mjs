@@ -24,7 +24,7 @@ const server=http.createServer(async (req,res)=>{
   try {
     const url=new URL(req.url,'http://127.0.0.1');
     if(url.pathname==='/') {res.writeHead(200,{'Content-Type':'text/html; charset=utf-8'});res.end(html);return;}
-    if(!/^\/profile\/cards\/[a-z0-9-]+\.svg$/.test(url.pathname)) {res.writeHead(404);res.end();return;}
+    if(!/^\/profile\/cards\/v2\/[a-z0-9-]+\.svg$/.test(url.pathname)) {res.writeHead(404);res.end();return;}
     const contents=await fs.readFile(path.join(root,url.pathname.slice(1)));
     res.writeHead(200,{'Content-Type':'image/svg+xml','Cache-Control':'no-cache'});res.end(contents);
   } catch {res.writeHead(404);res.end();}

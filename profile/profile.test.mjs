@@ -73,7 +73,7 @@ test('all 32 SVG cards render and contain embedded fonts and reduced-motion styl
     ...cfg.projects.map((_,i)=>'project-'+(i+1)),...Object.keys(cfg.links).map(n=>'link-'+n.toLowerCase())];
   assert.equal(names.length,16);
   for(const name of names) for(const suffix of ['','-light']) {
-    const svg=await fs.readFile(path.join(root,'profile/cards',name+suffix+'.svg'),'utf8');
+    const svg=await fs.readFile(path.join(root,'profile/cards/v2',name+suffix+'.svg'),'utf8');
     assert.match(svg,/data:font\/woff2;base64,/);
     assert.match(svg,/prefers-reduced-motion:reduce/);
     assert.doesNotMatch(svg,/<script\b|<foreignObject\b|(?:href|src)="https?:/i);
