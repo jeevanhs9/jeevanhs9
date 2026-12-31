@@ -1,0 +1,24 @@
+{
+  "username": "jeevanhs9",
+  "name": "Jeevan H S",
+  "shortName": "JEEVAN",
+  "role": "AI & DATA SCIENCE ENGINEERING STUDENT",
+  "location": "Bengaluru, India",
+  "tagline": "BUILDING INTELLIGENT THINGS, ONE SQUARE AT A TIME.",
+  "email": "jeevan20042002@gmail.com",
+  "linkedin": "https://www.linkedin.com/in/jeevan-h-s-b84a95339/",
+  "instagram": "https://www.instagram.com/jeevanx_07_/",
+  "github": "https://github.com/jeevanhs9",
+  "about": [
+    "AI & Data Science engineering student who enjoys turning ideas into working software.",
+    "Exploring machine learning, computer vision and full-stack development.",
+    "Curious by default. Building, testing and improving every iteration."
+  ],
+  "stack": ["Python", "C", "JavaScript", "React", "Node.js", "FastAPI", "Flask", "PyTorch", "Scikit-learn", "Git", "Jupyter", "SQL"],
+  "projects": [
+    {"name":"KRISHI MITRA", "description":"AI-enabled agriculture marketplace concept", "stack":"React · Flask · Python", "url":"https://github.com/jeevanhs9/KrishiMitra"},
+    {"name":"VISION AI", "description":"Object detection and computer vision", "stack":"Python · YOLOv8", "url":"https://github.com/jeevanhs9/YOLOv8-Object-Detection"},
+    {"name":"MLOPS LAB", "description":"Machine learning workflows and CI/CD", "stack":"Python · ML · GitHub Actions", "url":"https://github.com/jeevanhs9/titanic-mlops-ci-cd"},
+    {"name":"PROJECT JARVIS", "description":"Voice interaction and desktop automation", "stack":"Python · Speech · Automation", "url":"https://github.com/jeevanhs9/Jarvis-voice-assist"}
+  ]
+}
