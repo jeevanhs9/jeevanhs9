@@ -2,23 +2,31 @@
   "username": "jeevanhs9",
   "name": "Jeevan H S",
   "shortName": "JEEVAN",
-  "role": "AI & DATA SCIENCE ENGINEERING STUDENT",
+  "role": "AI & Data Science engineering student",
   "location": "Bengaluru, India",
-  "tagline": "BUILDING INTELLIGENT THINGS, ONE SQUARE AT A TIME.",
-  "email": "jeevan20042002@gmail.com",
-  "linkedin": "https://www.linkedin.com/in/jeevan-h-s-b84a95339/",
-  "instagram": "https://www.instagram.com/jeevanx_07_/",
-  "github": "https://github.com/jeevanhs9",
+  "portrait": "portrait.png",
+  "portraitCrop": { "left": 0.30, "top": 0.065, "size": 0.38 },
   "about": [
-    "AI & Data Science engineering student who enjoys turning ideas into working software.",
-    "Exploring machine learning, computer vision and full-stack development.",
-    "Curious by default. Building, testing and improving every iteration."
+    { "message": "Building intelligent applications and this profile", "date": "today" },
+    { "message": "Exploring machine learning and computer vision", "date": "ongoing" },
+    { "message": "Turning ideas into working software", "date": "ongoing" },
+    { "message": "AI & Data Science engineering student", "date": "profile" }
   ],
   "stack": ["Python", "C", "JavaScript", "React", "Node.js", "FastAPI", "Flask", "PyTorch", "Scikit-learn", "Git", "Jupyter", "SQL"],
   "projects": [
-    {"name":"KRISHI MITRA", "description":"AI-enabled agriculture marketplace concept", "stack":"React · Flask · Python", "url":"https://github.com/jeevanhs9/KrishiMitra"},
-    {"name":"VISION AI", "description":"Object detection and computer vision", "stack":"Python · YOLOv8", "url":"https://github.com/jeevanhs9/YOLOv8-Object-Detection"},
-    {"name":"MLOPS LAB", "description":"Machine learning workflows and CI/CD", "stack":"Python · ML · GitHub Actions", "url":"https://github.com/jeevanhs9/titanic-mlops-ci-cd"},
-    {"name":"PROJECT JARVIS", "description":"Voice interaction and desktop automation", "stack":"Python · Speech · Automation", "url":"https://github.com/jeevanhs9/Jarvis-voice-assist"}
-  ]
+    { "name": "Krishi Mitra", "url": "https://github.com/jeevanhs9/KrishiMitra", "description": "AI-enabled agriculture marketplace concept.", "language": "JavaScript", "tags": ["React", "Flask", "Python"] },
+    { "name": "Vision AI", "url": "https://github.com/jeevanhs9/YOLOv8-Object-Detection", "description": "Object detection and computer vision.", "language": "Python", "tags": ["YOLOv8", "Vision"] },
+    { "name": "MLOps Lab", "url": "https://github.com/jeevanhs9/titanic-mlops-ci-cd", "description": "Machine learning workflows and CI/CD.", "language": "Python", "tags": ["ML", "GitHub Actions"] },
+    { "name": "Project Jarvis", "url": "https://github.com/jeevanhs9/Jarvis-voice-assist", "description": "Voice interaction and desktop automation.", "language": "Python", "tags": ["Speech", "Automation"] }
+  ],
+  "links": {
+    "Instagram": "https://www.instagram.com/jeevanx_07_/",
+    "GitHub": "https://github.com/jeevanhs9",
+    "LinkedIn": "https://www.linkedin.com/in/jeevan-h-s-b84a95339/",
+    "Email": "mailto:jeevan20042002@gmail.com"
+  },
+  "palette": {
+    "light": { "card": "#FBF3EC", "border": "#EAD3CC", "text": "#1E0B0C", "secondary": "#7A5E5A", "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"] },
+    "dark": { "card": "#140A0B", "border": "#2E1A1C", "text": "#FBF3EC", "secondary": "#A98F8B", "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"] }
+  }
 }
