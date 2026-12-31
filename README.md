@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="profile/cards/v2/header-v3-light.svg">
-  <img width="100%" alt="Jeevan H S pixel portrait and profile header" src="profile/cards/v2/header-v3.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/v2/header-v4-light.svg">
+  <img width="100%" alt="Jeevan H S pixel portrait and profile header" src="profile/cards/v2/header-v4.svg">
 </picture>
 
 <picture>

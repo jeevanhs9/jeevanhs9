@@ -1,6 +1,7 @@
 # Profile cards
 
 Edit profile/config.json to change the profile text, links, stack, projects, colors and portrait crop.
+The portraitBackground.strength value controls the soft background tint from 0 to 1.
 The portrait is the supplied photo saved in profile/portrait.jpg. To use another photo,
 place it in profile/ and set the portrait filename and normalized crop coordinates in the config.
 

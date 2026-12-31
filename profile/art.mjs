@@ -80,7 +80,15 @@ async function portraitPixels(cfg, p, theme) {
     const neutral=Math.max(r,g,b)-Math.min(r,g,b);
     const background=(b>r*1.18 && b>75) || (neutral<38 && Math.min(r,g,b)>118);
     const px=32+x*9.25, py=25+y*9.25;
-    if(background) out+=rect(px.toFixed(2),py.toFixed(2),8.1,8.1,p.squares[0],1.5);
+      if(background) {
+        // Tint the original backdrop with a soft, square-grid halo.
+        const distance=Math.hypot((x-19.5)/32,(y-17)/32);
+        const t=clamp(distance,0,1), halo=1-t*t*(3-2*t);
+        const photoShade=clamp((245-(r+g+b)/3)/140,0,1);
+        const strength=clamp(cfg.portraitBackground?.strength ?? 0.7,0,1);
+        const tone=Math.round(clamp(halo*strength+photoShade*.12,0,1)*8)/8;
+        out+=rect(px.toFixed(2),py.toFixed(2),8.1,8.1,mix(p.squares[0],p.squares[1],tone),1.5);
+      }
     else {
       const luminance=clamp((r*.2126+g*.7152+b*.0722-15)/190,0,1);
       const index=Math.round(luminance*6)/6;
